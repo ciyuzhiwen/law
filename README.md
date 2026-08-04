@@ -3,5 +3,3 @@
 ## 使用方法
 1. 下载源码
 2. 解压后双击 index.html 浏览器打开即可
-## 在线预览
-https://ciyuzhiwen.github.io/law/
